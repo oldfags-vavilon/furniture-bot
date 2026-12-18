@@ -1,0 +1,11 @@
+﻿{
+  "autoLeaveVoice": true,
+  "autoLoadSounds": false,
+  "botPrefix": "Мебель, ",
+  "botToken": "",
+  "commandTrigger": "!",
+  "demoMode": true,
+  "soundPath": "./sounds/",
+  "statsFileName": "./stats.json"
+}
+
